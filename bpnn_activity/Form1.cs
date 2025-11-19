@@ -14,6 +14,7 @@ namespace bpnn_activity
     public partial class Form1 : Form
     {
         NeuralNet nn;
+        int ctr = 0;
         public Form1()
         {
             InitializeComponent();
@@ -23,7 +24,6 @@ namespace bpnn_activity
         {
             nn = new NeuralNet(4, 1, 1);
         }
-        int ctr = 0;
         private void btn_train_Click(object sender, EventArgs e)
         {
             for(int j = 0; j < 100; j++)

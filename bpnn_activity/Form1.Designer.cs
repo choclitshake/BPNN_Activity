@@ -140,11 +140,12 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(380, 13);
+            this.label3.Location = new System.Drawing.Point(263, 391);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(19, 13);
+            this.label3.Size = new System.Drawing.Size(265, 13);
             this.label3.TabIndex = 10;
-            this.label3.Text = "ctr";
+            this.label3.Text = "Each press of the training button performs 100 epochs.";
+            this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // Form1
             // 
